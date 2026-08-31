@@ -1,3 +1,5 @@
+
+
 # BJ's Wholesale Coupon Bot
 
 This simple script saves you time by automatically clipping every coupon on BJ’s Wholesale Club. Instead of clicking one coupon after another, you just run the bot and it does the work for you.
@@ -21,10 +23,10 @@ The tool works in any modern browser on desktop or mobile – no download or ins
 
 1. Open your browser (Chrome, Edge, Firefox, or Safari) and go to the coupons page above.
 2. Open the **browser console**:
-   - **Windows Chrome/Edge**: press `F12` or `Ctrl + Shift + I`, then click the **Console** tab.
-   - **Mac Chrome/Edge**: press `Option + ⌘ + J`.
-   - **Firefox**: press `F12` (Windows) or `Option + ⌘ + K` (Mac).
-   - **Safari**: first enable the **Develop** menu in Preferences → Advanced, then press `Option + ⌘ + C`.
+   - **Windows Chrome/Edge**: press `F12` or `Ctrl + Shift + I`, then click the **Console** tab.
+   - **Mac Chrome/Edge**: press `Option + ⌘ + J`.
+   - **Firefox**: press `F12` (Windows) or `Option + ⌘ + K` (Mac).
+   - **Safari**: first enable the **Develop** menu in Preferences → Advanced, then press `Option + ⌘ + C`.
 3. Copy one of the blocks below and paste it into the console, then hit **Enter**.
 
 ```javascript
@@ -110,7 +112,7 @@ This bot automates the entire process, saving you time and ensuring you don't mi
 
 - If some coupons remain after the bot stops, just run the same command again. No harm in repeating.
 - Make sure you are on the BJ’s coupons page and logged in before running the script.
-- If the bot seems too fast or too slow you can adjust `baseDelay`; if coupons keep remaining after it finishes, increase `maxAttempts` and run again. (See the second desktop snippet above.)
+- If the bot seems too fast or too slow you can adjust `baseDelay` (milliseconds); if coupons keep remaining after it finishes, increase `maxAttempts` and run again. (See the second desktop snippet above.)
 - You can safely close the console or switch tabs while the bot works.
 
 ---
